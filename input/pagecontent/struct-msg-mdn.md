@@ -38,7 +38,7 @@ Ces trois parties répondent à trois besoins distincts : la première permet à
 
 <blockquote class="stu-note">
     <p>
-    <b>Point d'attention :</b> un MDN ne s'affiche pas de la même façon selon le client de messagerie qui le reçoit. Le texte de la première partie est affiché par la plupart des clients. En revanche, la deuxième et la troisième partie peuvent être présentées comme des fichiers joints, voire masquées, et le courriel d'origine peut n'être proposé qu'au téléchargement, sous la forme d'un fichier <code>.eml</code>. Une personne chargée de reprendre l'erreur peut donc ne voir d'emblée que la première partie, et devoir ouvrir le courriel d'origine pour accéder aux documents. C'est pourquoi la première partie doit au moins contenir le code et le libellé de l'erreur. Ce point mérite d'être vérifié à l'intégration.
+    <b>Point d'attention :</b> un MDN ne s'affiche pas de la même façon selon le client de messagerie qui le reçoit. Le texte de la première partie est affiché par la plupart des clients. En revanche, la deuxième et la troisième partie peuvent être présentées comme des fichiers joints, voire masquées, et le courriel d'origine peut n'être proposé qu'au téléchargement, sous la forme d'un fichier <code>.eml</code>. Une personne chargée de reprendre l'erreur peut donc ne voir d'emblée que la première partie, et devoir ouvrir le courriel d'origine pour accéder aux documents. C'est pourquoi la première partie doit au moins contenir le code et le libellé de l'erreur. Ce point mérite d'être vérifié à l'intégration par les implémenteurs.
     </p>
 </blockquote>
 
